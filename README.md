@@ -1,5 +1,8 @@
 ## Hi there 👋
 
+I'm a Full-Stack Developer who enjoys building web applications and learning new technologies. I'm always curious about how things work and constantly looking for ways to improve my skills.
+
+I also work as a freelance webmaster, helping clients build, manage, and improve their websites.
 <!--
 **Florimelle/Florimelle** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
